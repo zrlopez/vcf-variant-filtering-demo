@@ -9,7 +9,7 @@
 # ── Core data processing ──────────────────────────────────
 pandas==2.2.2
 numpy==1.26.4
-scipy==1.13.1
+scipy==1.17.1
 scikit-learn==1.8.0
 
 # ── Visualization ─────────────────────────────────────────
